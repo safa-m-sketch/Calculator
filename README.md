@@ -8,3 +8,6 @@ Here are some keyboard shortcuts that are included in this program
 - Enter (on keyboard), which is the = button on the interface
 - Backspace (on keyboard), which is used to remove one digit
 - Delete (on keyboard) to remove all digits
+
+## Demo
+[YouTube Demo](https://youtu.be/iE6Yc5c454U)
